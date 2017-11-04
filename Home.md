@@ -9,9 +9,9 @@ This software is part of the Practice 1 of the class: "Tipologia y ciclo de vida
 
 Practice 1: Web Scrapping
 -------------------------
-Class: Tipologia y ciclo de vida de los datos
-Master of Data Science
-Universitat Oberta of Catalunya
+* Class: Tipologia y ciclo de vida de los datos
+* Master of Data Science
+* Universitat Oberta of Catalunya
 
 Author
 -------
