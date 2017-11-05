@@ -11,7 +11,7 @@ Practice 1: Web Scrapping
 -------------------------
 * Class: Tipologia y ciclo de vida de los datos
 * Master of Data Science
-* Universitat Oberta of Catalunya
+* [Universitat Oberta of Catalunya](http://www.uoc.edu/portal/ca/index.html)
 
 Author
 -------
