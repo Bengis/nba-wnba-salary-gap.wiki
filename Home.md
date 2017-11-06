@@ -3,16 +3,18 @@
 <img src="https://raw.githubusercontent.com/Bengis/nba-stats/master/Logo.png"
  alt="NBA Stats logo" title="NBA Stats" align="right" width=400/>
 
-NBA Stats is a scrapping tool that gives stats per year of the spanish players in the NBA.
+Have you ever wondered if the spanish NBA players could make a good NBA Team?
 
-* Language: Python 3.6.2.
-* Requires urllib, lxml and numpy.
+NBA Stats is a scrapping tool that gives stats, like points, rebounds and assists, per game of all the spanish players in the NBA, grouped by year. You will see the number of player, the total of points, rebounds, assists, per game adjusted to the 48 minutes of a NBA match.
 
 ## Author
 
 Jose Ignacio Bengoechea Isasa, ignacio.bengis@gmail.com
 
 ## Quickstart
+
+* Language: Python 3.6.2.
+* Requires urllib, lxml and numpy.
 
 Assuming git, python and pip installed:
 
@@ -32,4 +34,4 @@ Assuming git, python and pip installed:
 
 ## License
 
-The content of this project itself is licensed under the [Creative Commons Attribution 3.0 license](http://creativecommons.org/licenses/by/3.0/us/deed.en_US), and the underlying source code used to format and display that content is licensed under the [MIT license](http://opensource.org/licenses/mit-license.php).
+The content of this project itself is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), and the underlying source code used to format and display that content is licensed under the [MIT license](http://opensource.org/licenses/mit-license.php).
