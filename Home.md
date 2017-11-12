@@ -39,6 +39,20 @@ Assuming git, python and pip installed:
 * Master of Data Science.
 * [Universitat Oberta of Catalunya.](http://www.uoc.edu/portal/ca/index.html)
 
+## Dataset
+
+You can check the dataset of this proyect in this folder:
+
+[https://github.com/Bengis/nba-wnba-salary-gap/tree/master/data](https://github.com/Bengis/nba-wnba-salary-gap/tree/master/data)
+
+The dataset related to NBA players:
+
+[https://github.com/Bengis/nba-wnba-salary-gap/blob/master/data/nba-stats_out.csv](https://github.com/Bengis/nba-wnba-salary-gap/blob/master/data/nba-stats_out.csv)
+
+The dataset related to WNBA players:
+
+[https://github.com/Bengis/nba-wnba-salary-gap/blob/master/data/wnba-stats_out.csv](https://github.com/Bengis/nba-wnba-salary-gap/blob/master/data/wnba-stats_out.csv)
+
 ## License
 
-The content of this project itself is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), and the underlying source code used to format and display that content is licensed under the [MIT license](http://opensource.org/licenses/mit-license.php).
+The content of this project itself is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/), and the underlying source code used to format and display that content is licensed under the [MIT license](http://opensource.org/licenses/mit-license.php).
