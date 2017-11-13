@@ -1,6 +1,6 @@
-# NBA Stats
+# NBA and WNBA salary gap
 
-## Stats of the NBA and WNBA players related to the gender pay gap.
+## Stats of the NBA and WNBA players related to the salary gap.
 
 Did you know that the salary gap between NBA and WNBA is one of the biggest in the sports?
 
