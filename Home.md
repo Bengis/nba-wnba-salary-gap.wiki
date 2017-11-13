@@ -40,6 +40,12 @@ Assuming git, python and pip installed:
 * [Universitat Oberta of Catalunya.](http://www.uoc.edu/portal/ca/index.html)
 * Tutored by: Laia Subirats Maté
 
+## PDF Report
+
+You can check the report of this proyect in this link. The report is in spanish.
+
+[https://github.com/Bengis/nba-wnba-salary-gap/blob/master/doc/informe-nba-wnba-salary-gap.pdf](https://github.com/Bengis/nba-wnba-salary-gap/blob/master/doc/informe-nba-wnba-salary-gap.pdf)
+
 ## Dataset
 
 You can check the dataset of this proyect in this folder:
